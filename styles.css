@@ -78,6 +78,8 @@ figcaption { margin-top: 17px; text-align: center; font-size: 11px; color: var(-
 .home-footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 24px; }
 .home-footer a { display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 400; color: #626267; text-decoration: none; }
 .home-footer a:hover { color: var(--blue); text-decoration: underline; }
+.home-footer .home-operator { margin: 12px 0 0; font-size: 13px; color: #626267; text-align: center; }
+.home-footer .home-copyright { margin: 4px 0 0; font-size: 12px; color: #626267; text-align: center; }
 @media (max-width: 760px) {
   .home-wrap { width: min(560px, calc(100% - 32px)); }
   .home-gallery { grid-template-columns: 1fr; gap: 32px; padding: 24px 16px 26px; border-radius: 20px; }
